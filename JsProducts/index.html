@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home Decor Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Home Decor Shop</h1>
+      <div class="cart-icon" id="cart-icon">
+        🛒 <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="products container" id="products"></section>
+  </main>
+
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+      <div>Total: $<span id="cart-total">0.00</span></div>
+      <button id="checkout-btn">Checkout</button>
+      <button id="close-cart-btn">Close</button>
+    </div>
+  </aside>
+
+  <div class="product-modal" id="product-modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="close-modal" aria-label="Close &times;">&times;</button>
+      <img src="" alt="" id="modal-img" />
+      <h3 id="modal-title"></h3>
+      <p id="modal-description"></p>
+      <p class="price" id="modal-price"></p>
+      <button id="add-to-cart-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Home Decor Shop</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
